@@ -1,0 +1,25 @@
+/* CSS GLOBAL RESET */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1{
+    font-size: 2rem;
+    margin-top: 250px;
+    text-align: center;
+}
+
+@media (max-width: 823px){
+    h1{
+        font-size: 2.5rem;
+        margin-top: 200px;
+    }
+}
+@media (max-width: 582px){
+    h1{
+        font-size: 2.5rem;
+        margin-top: 200px;
+    }
+}
